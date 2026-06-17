@@ -1,6 +1,8 @@
+import Navbar from "./components/Navbar.jsx"
+
 function App() {
   return (
-    <h1 className="font-roboto">Hello</h1>
+    <Navbar />
   )
 }
 
