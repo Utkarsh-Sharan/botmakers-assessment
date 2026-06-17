@@ -1,3 +1,16 @@
+@font-face {
+  font-family: "Orbitron";
+  src: url("./assets/fonts/orbitron.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("./assets/fonts/roboto.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
